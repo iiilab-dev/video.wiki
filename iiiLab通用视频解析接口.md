@@ -12,7 +12,7 @@ Content-Type: application/x-www-form-urlencoded
 :---|:---|:---|:---|:---
 link|视频链接|要解析的视频页面地址|不可空|http://weibo.com/tv/v/EFSNuE1Ky
 timestamp|当前时间戳（毫秒）|发起请求时的时间戳|不可空|1509457938068
-sign|签名|[查看接口签名方法](https://gitee.com/iiiLab/video-api/wikis/%E6%8E%A5%E5%8F%A3%E7%AD%BE%E5%90%8D%E6%96%B9%E6%B3%95)|不可空|2b77c8f00be1c1ec310a8860164835a6
+sign|签名|[查看接口签名方法](https://github.com/pipaihuman/video/wiki/%E6%8E%A5%E5%8F%A3%E7%AD%BE%E5%90%8D%E6%96%B9%E6%B3%95)|不可空|2b77c8f00be1c1ec310a8860164835a6
 client|客户ID|iiiLab分配给您的客户ID|不可空|996981887a27d721
 
 **成功返回数据：**
