@@ -17,19 +17,18 @@ client|客户ID|iiiLab分配给您的客户ID|不可空|996981887a27d721
 
 **成功返回数据：**
 
-![](https://gitee.com/iiiLab/video-api/raw/master/img/common_succ.png)
+![](https://github.com/pipaihuman/video/blob/b603b2ff48d2292163bfbc0d5e941628618faac8/img/common_succ.png)
 
 **失败返回数据：**
 
-![](https://gitee.com/iiiLab/video-api/raw/master/img/common_fail.png)
+![](https://github.com/pipaihuman/video/blob/b603b2ff48d2292163bfbc0d5e941628618faac8/img/common_fail.png)
 
 **返回结果说明：**
 
 * 当retCode为200时代表成功，非200代表失败，如果失败，retDesc为失败原因。
 * 如果解析成功，data为解析结果数据，存在两种可能：
   1. 如果是视频，其中video为视频地址，一定有；cover为视频封面地址，可能为空；text为视频标题，可能为空。
-      1. 如果是全民K歌的链接，返回结果里还有另外两个字段：videoType(音视频类型，两种可能值：audio, video)，songName(歌曲名称)
-  2. 如果是图集，则imgs为图片地址数组。（目前小红书、Instagram、淘宝天猫支持解析图集）
+  2. 如果是图集，则imgs为图片地址数组。
 * 如果请求失败，retCode为错误代码，retDesc为错误原因，retCode和retDesc是一对多关系，可能出现的错误原因：
 
 <table>
