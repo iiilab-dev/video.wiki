@@ -1,3 +1,7 @@
+### ❗该文档为老版本接口。建议使用新版本接口，新版本接口返回数据更多，扩展性更好。👉 [新版本接口文档](https://github.com/iiilab-dev/post/wiki/%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3)
+
+<br>
+
 **说明：** 此接口为通用解析接口，支持解析[iiiLab](https://weibo.iiilab.com/)所支持的所有平台视频
 
 **接口地址：** https://service.iiilab.com/video/download
